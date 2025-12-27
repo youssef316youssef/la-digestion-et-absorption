@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Aliments, la Digestion et l'Absorption</title>
+    <style>
+        /* === STYLES GÉNÉRAUX === */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 12pt;
+            line-height: 1.4;
+            color: #000000;
+            background-color: #ffffff;
+            width: 210mm;
+            margin: 0 auto;
+            padding: 15mm 20mm;
+            counter-reset: page-number;
+        }
+        
+        /* === COULEURS SIMPLES AJOUTÉES === */
+        .page-header {
+            background-color: #e6f7ff; /* Bleu très clair */
+            border-bottom: 3px double #0066cc;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 5px;
+        }
+        
+        /* === COULEURS DES TITRES === */
+        h2 {
+            background-color: #f0f8ff; /* Bleu très clair */
+            padding: 10px;
+            border-left: 4px solid #0066cc;
+            color: #003366;
+        }
+        
+        /* Grands titres en ROUGE (I, II, III...) */
+        .grand-titre {
+            color: #cc0000 !important; /* Rouge */
+            font-size: 16pt;
+            text-decoration: underline;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #cc0000;
+        }
+        
+        /* Petits titres en VERT (1, 2, 3...) */
+        .petit-titre {
+            color: #006600 !important; /* Vert */
+            font-size: 14pt;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            padding-left: 10px;
+            border-left: 3px solid #006600;
+        }
+        
+        /* Alphabets en GRIS (a, b, c...) */
+        .alphabet-titre {
+            color: #666666 !important; /* Gris */
+            font-size: 13pt;
+            margin-top: 15px;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            font-weight: bold;
+        }
+        
+        h3 {
+            color: #0066cc;
+            border-bottom: 1px solid #cce5ff;
+            padding-bottom: 5px;
+        }
+        
+        h4 {
+            color: #0099cc;
+        }
+        
+        /* === EN-TÊTE DE PAGE === */
+        .page-header {
+            text-align: center;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            position: relative;
+        }
+        
+        .page-header h1 {
+            font-size: 16pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            color: #003366;
+        }
+        
+        .page-header .subtitle {
+            font-size: 14pt;
+            font-style: italic;
+            color: #0066cc;
+        }
+        
+        /* === NUMÉROTATION DES PAGES === */
+        .page-number::after {
+            counter-increment: page-number;
+            content: "Page " counter(page-number);
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            font-size: 10pt;
+            font-weight: normal;
+            color: #666666;
+        }
+        
+        /* === STYLES DES TITRES === */
+        h2 {
+            font-size: 14pt;
+            font-weight: bold;
+            text-decoration: underline;
+            text-align: center;
+            margin: 25px 0 15px 0;
+            padding-top: 10px;
+        }
+        
+        /* === PARAGRAPHES ET TEXTE === */
+        p {
+            margin-bottom: 12px;
+            text-align: justify;
+            text-indent: 20px;
+        }
+        
+        .no-indent {
+            text-indent: 0;
+        }
+        
+        /* === TABLEAUX AVEC COULEURS === */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 11pt;
+            page-break-inside: avoid;
+        }
+        
+        table th {
+            border: 1px solid #000000;
+            padding: 8px 5px;
+            text-align: center;
+            font-weight: bold;
+            background-color: #e6f2ff; /* Bleu clair */
+            color: #003366;
+        }
+        
+        table td {
+            border: 1px solid #000000;
+            padding: 8px 5px;
+            text-align: left;
+            vertical-align: top;
+            background-color: #f9fbff; /* Bleu très très clair */
+        }
+        
+        .table-title {
+            text-align: center;
+            font-weight: bold;
+            margin: 10px 0 5px 0;
+            font-style: italic;
+            color: #0066cc;
+        }
+        
+        /* === LISTES === */
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 12px;
+        }
+        
+        li {
+            margin-bottom: 6px;
+        }
+        
+        /* === ENCADRÉS ET NOTES AVEC COULEURS === */
+        .encadre {
+            border: 1px solid #0066cc;
+            padding: 12px;
+            margin: 15px 0;
+            background-color: #f0f8ff; /* Bleu très clair */
+            page-break-inside: avoid;
+            border-radius: 5px;
+        }
+        
+        .important {
+            border-left: 3px solid #0066cc;
+            padding-left: 12px;
+            margin: 15px 0;
+            font-weight: bold;
+            background-color: #f0f8ff; /* Bleu très clair */
+            padding: 12px;
+            border-radius: 3px;
+        }
+        
+        .note {
+            border: 1px dashed #0066cc;
+            padding: 10px;
+            margin: 12px 0;
+            background-color: #f5fbff; /* Bleu très très clair */
+            font-style: italic;
+            border-radius: 5px;
+        }
+        
+        /* === EXPÉRIENCES ET ACTIVITÉS AVEC COULEURS === */
+        .experience {
+            border: 1px solid #3399cc;
+            padding: 12px;
+            margin: 15px 0;
+            background-color: #f0faff; /* Bleu très clair */
+            page-break-inside: avoid;
+            border-radius: 5px;
+        }
+        
+        .experience-title {
+            font-weight: bold;
+            text-decoration: underline;
+            margin-bottom: 8px;
+            color: #0066cc;
+        }
+        
+        .activite {
+            border: 1px solid #0066cc;
+            padding: 12px;
+            margin: 15px 0;
+            background-color: #f0f8ff; /* Bleu très clair */
+            border-radius: 5px;
+        }
+        
+        .activite-title {
+            font-weight: bold;
+            text-decoration: underline;
+            margin-bottom: 8px;
+            color: #0066cc;
+        }
+        
+        /* === QUESTIONS/RÉPONSES AVEC COULEURS === */
+        .question {
+            font-weight: bold;
+            margin: 12px 0 6px 0;
+            color: #0066cc;
+            background-color: #f0f8ff;
+            padding: 8px;
+            border-radius: 3px;
+        }
+        
+        .reponse {
+            margin-left: 20px;
+            margin-bottom: 12px;
+            padding-left: 10px;
+            border-left: 2px solid #66b3ff;
+            background-color: #f9fbff;
+            padding: 10px;
+            border-radius: 3px;
+        }
+        
+        /* === SCHÉMAS ET FIGURES === */
+        .schema {
+            border: 1px solid #0066cc;
+            height: 150px;
+            margin: 15px auto;
+            position: relative;
+            background-color: #f0f8ff; /* Bleu très clair */
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+        }
+        
+        .schema-text {
+            color: #666666;
+            font-style: italic;
+        }
+        
+        /* === ÉQUATIONS AVEC COULEURS === */
+        .equation {
+            text-align: center;
+            margin: 15px 0;
+            font-family: 'Cambria', 'Times New Roman', serif;
+            font-weight: bold;
+            padding: 10px;
+            background-color: #f0f8ff; /* Bleu très clair */
+            border-radius: 5px;
+            border: 1px solid #cce5ff;
+        }
+        
+        /* === SAUTS DE PAGE === */
+        .page-break {
+            page-break-before: always;
+            margin-top: 30px;
+        }
+        
+        /* === MARQUEURS DE SECTION AVEC COULEURS === */
+        .section-start {
+            border-top: 2px solid #0066cc;
+            padding-top: 20px;
+            margin-top: 25px;
+        }
+        
+        /* === RÉSULTATS ET CONCLUSIONS AVEC COULEURS === */
+        .resultat {
+            margin-left: 20px;
+            margin-bottom: 5px;
+            padding: 5px;
+            background-color: #f9fbff;
+            border-radius: 3px;
+        }
+        
+        .conclusion {
+            margin-left: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            padding: 5px;
+            background-color: #e6f2ff;
+            border-radius: 3px;
+        }
+        
+        /* === PROBLÉMATIQUES AVEC COULEURS === */
+        .problematique {
+            font-weight: bold;
+            margin: 15px 0;
+            padding-left: 15px;
+            border-left: 3px solid #0066cc;
+            background-color: #f0f8ff; /* Bleu très clair */
+            padding: 15px;
+            border-radius: 5px;
+        }
+        
+        /* === STYLES SPÉCIFIQUES AVEC COULEURS === */
+        .constituant-categorie {
+            font-weight: bold;
+            background-color: #cce5ff; /* Bleu moyen */
+            text-align: center;
+            color: #003366;
+        }
+        
+        .centered {
+            text-align: center;
+        }
+        
+        .underline {
+            text-decoration: underline;
+        }
+        
+        /* === PIED DE PAGE === */
+        .page-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 10pt;
+            color: #666666;
+            padding: 10px 0;
+            border-top: 1px solid #cccccc;
+            background-color: #f0f8ff;
+        }
+        
+        /* === IMPRESSION === */
+        @media print {
+            body {
+                width: 210mm;
+                min-height: 297mm;
+                margin: 0;
+                padding: 15mm 20mm;
+            }
+            
+            .page-break {
+                page-break-before: always;
+            }
+            
+            .no-print {
+                display: none;
+            }
+            
+            /* Correction de la numérotation pour l'impression */
+            .page-number::after {
+                content: "Page " counter(page-number);
+            }
+        }
+        
+        /* === CONTENEUR PRINCIPAL === */
+        .content {
+            position: relative;
+            min-height: 257mm;
+            padding-bottom: 30px;
+            margin-bottom: 20px;
+        }
+        
+        /* === MARGE POUR LES RÉPONSES === */
+        .marge-reponse {
+            background-color: #ffffcc;
+            border-left: 3px solid #ffcc00;
+            padding: 8px;
+            margin: 10px 0;
+            border-radius: 3px;
+        }
+        
+        /* Style pour les pages */
+        .page {
+            min-height: 267mm;
+            margin-bottom: 10mm;
+        }
+        
+        /* Couleurs pour les lignes alternées des tableaux */
+        table tr:nth-child(even) td {
+            background-color: #f0f8ff; /* Bleu très clair */
+        }
+        
+        table tr:nth-child(odd) td {
+            background-color: #f9fbff; /* Bleu encore plus clair */
+        }
+        
+        /* Style pour les titres avec chiffres romains */
+        .titre-roman {
+            display: block;
+            font-size: 16pt;
+            font-weight: bold;
+            color: #cc0000; /* Rouge */
+            margin-top: 25px;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #cc0000;
+        }
+    </style>
+</head>
+<body>
+    <!-- PAGE 1 -->
+    <div class="content page">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <h2>Introduction</h2>
+        <p>Pour maintenir l'activité de notre organisme, nous consommons des aliments d'origine animale et d'origine végétale.</p>
+        
+        <div class="problematique">
+            <h4>Problématiques à résoudre :</h4>
+            <ul>
+                <li>Quelles sont les composantes des aliments que nous consommons ?</li>
+                <li>Quelles sont les transformations que subissent ces aliments dans notre tube digestif ?</li>
+                <li>Quels sont les rôles des aliments ?</li>
+            </ul>
+        </div>
+        
+        <div class="section-start">
+            <div class="grand-titre">I. COMPOSITION DES ALIMENTS</div>
+            <div class="petit-titre">1. Analyse de deux aliments : le pain et le lait</div>
+            <div class="alphabet-titre">a. Activité</div>
+            <p>Le tableau ci-dessous représente les manipulations qui permettent de mettre en évidence les compositions minérales et organiques de l'aliment, cela par utilisation de techniques et de réactifs (indicateurs colorés) spécifiques :</p>
+        </div>
+        
+        <div class="table-title">Tableau 1 : Tests d'identification des constituants alimentaires</div>
+        <table>
+            <thead>
+                <tr>
+                    <th width="30%">Constituants de base</th>
+                    <th width="35%">Mise en évidence (tests)</th>
+                    <th width="35%">Résultats</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td colspan="3" class="constituant-categorie">CONSTITUANTS MINÉRAUX</td>
+                </tr>
+                <tr>
+                    <td>Eau</td>
+                    <td>Par chauffage</td>
+                    <td>Vapeur d'eau (buée) et gouttelettes d'eau sur la paroi du tube à essai</td>
+                </tr>
+                <tr>
+                    <td>Sels de chlorures</td>
+                    <td>Par ajout du nitrate d'argent</td>
+                    <td>Formation de précipité blanc qui noircit à la lumière</td>
+                </tr>
+                <tr>
+                    <td>Sels de calcium</td>
+                    <td>Par ajout de l'oxalate d'ammonium</td>
+                    <td>Formation de précipité blanc</td>
+                </tr>
+                <tr>
+                    <td colspan="3" class="constituant-categorie">CONSTITUANTS ORGANIQUES</td>
+                </tr>
+                <tr>
+                    <td>Glucose (sucre réducteur)</td>
+                    <td>Par ajout de la liqueur de Fehling au filtrat avec chauffage</td>
+                    <td>Formation de précipité rouge brique</td>
+                </tr>
+                <tr>
+                    <td>Amidon</td>
+                    <td>Par ajout de gouttes d'eau iodée</td>
+                    <td>Tâche bleu-violet</td>
+                </tr>
+                <tr>
+                    <td>Protides</td>
+                    <td>Ajout de l'acide nitrique</td>
+                    <td>Tâche jaune</td>
+                </tr>
+                <tr>
+                    <td>Lipides (matière grasse ou corps gras)</td>
+                    <td>Frotter l'aliment sur une feuille de papier</td>
+                    <td>Tâche de translucide qui ne disparaît pas avec la chaleur</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <p>En se basant sur le tableau ci-dessus, interpréter les résultats et donner les conclusions appropriées aux manipulations réalisées :</p>
+        
+        <div class="activite">
+            <div class="activite-title">Analyse du pain</div>
+            <div class="resultat">Résultat : Vapeur d'eau et gouttelettes</div>
+            <div class="conclusion">Conclusion : Le pain contient de l'eau</div>
+            
+            <div class="resultat">Résultat : Précipité blanc qui noircit à la lumière</div>
+            <div class="conclusion">Conclusion : Le pain contient les sels de chlorure</div>
+            
+            <div class="resultat">Résultat : Précipité rouge brique avec la liqueur de Fehling</div>
+            <div class="conclusion">Conclusion : Le pain contient un sucre simple (glucose)</div>
+        </div>
+        
+        <div class="schema">
+            <div class="schema-text">[Schéma : Test à l'eau iodée sur une tranche de pain]</div>
+        </div>
+        
+        <div class="resultat">Résultat : Tache bleu violacé</div>
+        <div class="conclusion">Conclusion : Le pain contient de l'amidon</div>
+    </div>
+    
+    <!-- PAGE 2 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="activite">
+            <div class="activite-title">Analyse du lait</div>
+            <div class="resultat">Résultat : vapeur d'eau et gouttelettes</div>
+            <div class="conclusion">Conclusion : Le lait contient de l'eau</div>
+            
+            <div class="resultat">Résultat : Précipité blanc avec le nitrate d'argent</div>
+            <div class="conclusion">Conclusion : Le lait contient des sels de chlorure</div>
+            
+            <div class="resultat">Résultat : Précipité blanc avec l'oxalate d'ammonium</div>
+            <div class="conclusion">Conclusion : Le lait contient des sels de calcium</div>
+            
+            <div class="resultat">Résultat : Précipité rouge brique avec la liqueur de Fehling</div>
+            <div class="conclusion">Conclusion : Le lait contient du glucose</div>
+            
+            <div class="resultat">Résultat : Coloration jaune avec l'acide nitrique</div>
+            <div class="conclusion">Conclusion : Le lait contient des protides</div>
+            
+            <div class="resultat">Résultat : Tache translucide qui ne disparaît pas à la chaleur</div>
+            <div class="conclusion">Conclusion : Le lait contient des lipides</div>
+        </div>
+        
+        <div class="important">
+            <h4>Conclusion générale :</h4>
+            <p>En analysant les compositions du pain et du lait, nous concluons qu'ils sont composés d'un groupe d'aliments simple : l'eau, les sels minéraux et les substances organiques (lipides, protéines, glucides et les vitamines).</p>
+            <p>Les aliments, tels que le pain, le lait, les légumes, les fruits et les viandes, sont des aliments composés car ils contiennent des aliments simples.</p>
+        </div>
+        
+        <div class="encadre">
+            <p><strong>Aliment simple :</strong> composé essentiellement d'une seule catégorie de nutriments organique (glucides, lipides, protides ou vitamines) ou minérale (sel de chlorure, sel de calcium, …).</p>
+            <p><strong>Aliment composé :</strong> composé au moins de deux aliments simples (ex. : pain, lait, poisson, …).</p>
+        </div>
+        
+        <div class="petit-titre">Exercice d'application</div>
+        
+        <div class="table-title">Tableau 2 : Composition nutritionnelle de différents aliments (pour 100g)</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Aliment</th>
+                    <th>Glucides (g)</th>
+                    <th>Protides (g)</th>
+                    <th>Lipides (g)</th>
+                    <th>Eau (g)</th>
+                    <th>Calcium (mg)</th>
+                    <th>Phosphore (mg)</th>
+                    <th>Fer (mg)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Lait - Yaourt</td>
+                    <td>5</td>
+                    <td>3,5</td>
+                    <td>3</td>
+                    <td>87</td>
+                    <td>125</td>
+                    <td>90</td>
+                    <td>0,1</td>
+                </tr>
+                <tr>
+                    <td>Fromage</td>
+                    <td>0</td>
+                    <td>3,4</td>
+                    <td>1,5</td>
+                    <td>90</td>
+                    <td>140</td>
+                    <td>70</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Viande de bœuf</td>
+                    <td>0,5</td>
+                    <td>18</td>
+                    <td>10</td>
+                    <td>70</td>
+                    <td>10</td>
+                    <td>206</td>
+                    <td>2,3</td>
+                </tr>
+                <tr>
+                    <td>Volailles</td>
+                    <td>0</td>
+                    <td>21</td>
+                    <td>8</td>
+                    <td>71</td>
+                    <td>12</td>
+                    <td>200</td>
+                    <td>1,1</td>
+                </tr>
+                <tr>
+                    <td>Sardine</td>
+                    <td>0</td>
+                    <td>17,6</td>
+                    <td>7,5</td>
+                    <td>73</td>
+                    <td>333</td>
+                    <td>250</td>
+                    <td>1,3</td>
+                </tr>
+                <tr>
+                    <td>Œufs</td>
+                    <td>0,6</td>
+                    <td>13</td>
+                    <td>12</td>
+                    <td>73</td>
+                    <td>55</td>
+                    <td>500</td>
+                    <td>2,8</td></tr>
+                <tr>
+                    <td>Pain</td>
+                    <td>50</td>
+                    <td>8</td>
+                    <td>1,2</td>
+                    <td>36</td>
+                    <td>50</td>
+                    <td>90</td>
+                    <td>1,5</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="question">1. Dégagez du tableau un exemple d'aliment simple.</div>
+        <div class="question">2. Pourquoi le lait, les viandes, le pain et les œufs sont considérés comme aliments composés ?</div>
+        
+        <div class="reponse">
+            <p><strong>Réponses :</strong></p>
+            <p>1. Exemples d'aliments simples : glucides, protides, lipides, calcium, …</p>
+            <p>2. Le lait, les viandes, le pain et les œufs sont considérés comme aliments composés, car ils sont constitués de plusieurs aliments simples.</p>
+        </div>
+    </div>
+    
+    <!-- PAGE 3 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="grand-titre">II. LA DIGESTION DES ALIMENTS</div>
+        <div class="petit-titre">1. Historique sur la digestion</div>
+        
+        <div class="experience">
+            <div class="experience-title">Expérience in vivo de Réaumur (1750)</div>
+            <p>Le naturaliste Français Réaumur a fait avaler à une buse (oiseau) un tube en fer ouvert aux deux bouts, contenant un morceau de viande. Après quelques heures, l'oiseau recrache le tube.</p>
+            <p>Réaumur observa que le tube est intact, sans aucune trace de frottements sur sa surface cependant, la viande qu'il contient a perdu sa consistance et s'est transformée en bouillie.</p>
+        </div>
+        
+        <div class="experience">
+            <div class="experience-title">Expérience in vitro de Spallanzani (1780)</div>
+            <p>Le biologiste Italien Lazzaro Spallanzani poursuit les travaux de Réaumur, il a mis de la viande et de l'eau dans deux tubes.</p>
+            <p>Dans l'un des deux tubes il a ajouté un liquide provenant de son estomac (sue gastrique). Spallanzani a placé les deux tubes au chaud à une température identique à celle du corps humain.</p>
+            <p>Au bout de 3 jours, la viande dans le tube contenant le suc gastrique a perdu sa consistance et s'est liquéfiée alors qu'elle ne l'est dans l'autre tube.</p>
+        </div>
+        
+        <div class="question">Exploitation du document :</div>
+        <div class="question">1. Dégager, à partir des travaux de Réaumur, ce qui prouve que la digestion des aliments n'est pas un phénomène purement mécanique.</div>
+        <div class="question">2. Proposer une hypothèse pour expliquer la transformation de la viande en bouillie dans les tubes utilisés par Réaumur.</div>
+        <div class="question">3. À partir des résultats de l'expérience réalisée par Spallanzani, montrer que la digestion est un phénomène essentiellement chimique.</div>
+        <div class="question">4. Préciser l'effet de l'action mécanique de la digestion.</div>
+        
+        <div class="reponse">
+            <p><strong>Réponses :</strong></p>
+            <p>1. La transformation de la viande contenue à l'intérieur de tube en fer en bouillie sans intervention ni de force et ni de mouvements.</p>
+            <p>2. La transformation de la viande en bouillie est faite par réactions chimiques.</p>
+            <p>3. La digestion de la viande est effectuée par le suc gastrique (liquide sécrété par l'estomac).</p>
+            <p>4. L'action mécanique de la digestion facilite la digestion chimique des aliments dans le tube digestif.</p>
+        </div>
+        
+        <div class="important">
+            <h4>Conclusion :</h4>
+            <p>La digestion est l'ensemble des transformations mécanique et chimique que subissent les aliments dans le tube digestif.</p>
+        </div>
+        
+        <div class="petit-titre">2. Mise en évidence de la digestion de l'amidon dans la bouche</div>
+        
+        <div class="activite">
+            <div class="activite-title">Problème</div>
+            <p>Le pain est un aliment composé riche en amidon. On mastique un morceau de pain dans la bouche pendant plusieurs minutes, il prend légèrement un goût sucré.</p>
+            
+            <div class="activite-title">Hypothèse</div>
+            <p>"Dans la bouche, la présence de certaines substances dans la salive favorise la transformation de l'amidon en sucre sucré".</p>
+            
+            <div class="activite-title">Expérience</div>
+            <p>On prépare un tube contenant un mélange d'eau et d'amidon cuit : empois d'amidon. C'est le tube (1) : tube témoin.</p>
+            <p>On préparer un autre tube contenant l'empois d'amidon et un peu de salive fraîche (tube 2).</p>
+            <p>Après 20 minutes au bain Marie à 37°C, on relève dans chaque tube une petite quantité de liquide qu'on teste à l'eau iodée et à la liqueur de Fehling.</p>
+        </div>
+    </div>
+    
+    <!-- PAGE 4 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="table-title">Tableau 3 : Résultats des tests sur l'empois d'amidon avec et sans salive</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tube</th>
+                    <th>Test à l'eau iodée</th>
+                    <th>Test à la liqueur de Fehling</th>
+                    <th>Interprétation</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Tube (1) : Empois d'amidon sans salive</td>
+                    <td>Coloration bleu-violet</td>
+                    <td>Pas de précipité rouge brique</td>
+                    <td>Présence de l'amidon : Absence du sucre réducteur (Maltose)</td>
+                </tr>
+                <tr>
+                    <td>Tube (2) : Empois d'amidon + salive fraîche</td>
+                    <td>Pas de coloration bleu-violet</td>
+                    <td>Précipité rouge brique</td>
+                    <td>Absence de l'amidon : Présence du sucre réducteur (Maltose)</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="important">
+            <h4>Interprétation des résultats :</h4>
+            <p>À partir des expériences précédentes, nous concluons que la salive contient une substance qui permet en présence d'eau et à une température de 37° la transformation de l'amidon (grosses molécules et goût non sucré), en petites molécules de maltose (sucre simple au goût sucré).</p>
+        </div>
+        
+        <div class="alphabet-titre">Mise en évidence de la substance en question :</div>
+        
+        <div class="table-title">Tableau 4 : Composition de la salive et action sur l'amidon</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Éléments de la salive</th>
+                    <th width="20%">Réaction avec amidon</th>
+                    <th>Origine</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Eau (99%)</td>
+                    <td>-</td>
+                    <td rowspan="4">Glandes salivaires<br>(parotides, sublinguales, sous-mandibulaires)</td>
+                </tr>
+                <tr>
+                    <td>Sels minéraux (1%)</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Amylase salivaire (0,1%)</td>
+                    <td>+</td>
+                </tr>
+                <tr>
+                    <td>Mucus</td>
+                    <td>-</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <p class="centered">(- : pas de transformation de l'amidon en sucre réducteur ; + : Transformation de l'amidon en sucre réducteur)</p>
+        
+        <div class="schema">
+            <div class="schema-text">[Schéma de l'emplacement des glandes salivaires]</div>
+        </div>
+        
+        <div class="question">Déterminer l'élément chimique actif (qui réagit avec l'amidon) contenu dans la salive et qui catalyse la transformation de l'amidon en sucre réducteur.</div>
+        
+        <div class="reponse">
+            <p><strong>Réponse :</strong> le seul élément contenu dans la salive et qui transforme l'amidon en sucre réducteur est : l'amylase salivaire (c'est une enzyme digestive).</p>
+        </div>
+        
+        <div class="encadre">
+            <p><strong>Définition d'une enzyme :</strong> élément chimique de nature protéique qui catalyse une réaction chimique. (ex. L'amylase salivaire qui catalyse la réaction de simplification moléculaire de l'amidon en maltose).</p>
+        </div>
+        
+        <div class="schema">
+            <div class="schema-text">[La simplification moléculaire de l'amidon sous l'action de l'amylase salivaire]</div>
+        </div>
+    </div>
+    
+    <!-- PAGE 5 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="question">1. Décrire l'action de l'amylase sur l'amidon.</div>
+        <div class="question">2. Écrire la réaction chimique de digestion chimique de l'amidon en utilisant les termes suivants :<br>
+        Amidon – Maltose - Amylase salivaire – eau (H₂O) – Température (37°C)</div>
+        
+        <div class="reponse">
+            <p><strong>Réponses :</strong></p>
+            <p>1. L'amylase digère chimiquement l'amidon est cela en dissociant les liaisons entre les molécules du glucose.</p>
+            <p>2. 
+                <div class="equation">
+                    Amidon + H₂O + Amylase salivaire → Maltose + Amylase salivaire<br>
+                    (37°C)
+                </div>
+            </p>
+        </div>
+        
+        <div class="important">
+            <h4>Conclusion :</h4>
+            <p>Au niveau la bouche, les aliments se transforment en petits morceaux sous l'action mécanique des dents (mastication) et de la langue (brassage et malaxation) et subissent l'action chimique par l'enzyme amylase salivaire contenue dans la salive et qui transforme l'amidon en sucre simple appelé maltose et cela selon la réaction suivante :</p>
+            <div class="equation">
+                Amidon + H₂O + Amylase salivaire → Maltose + Amylase salivaire<br>
+                (37°C)
+            </div>
+        </div>
+        
+        <div class="petit-titre">3. Mise en évidence de la digestion dans l'estomac</div>
+        <p>À la fin de la digestion dans la bouche le bol alimentaire est formé, ce dernier est acheminé vers l'estomac en traversant l'œsophage (voir feuille de dessin).</p>
+        <p>On appelle déglutition le déplacement du bol alimentaire à travers l'œsophage.</p>
+        
+        <div class="table-title">Tableau 5 : Analyse du bol alimentaire avant et après le passage dans l'estomac</div>
+        <table>
+            <thead>
+                <tr>
+                    <th width="50%">Composition de bol avant d'arriver à l'estomac</th>
+                    <th width="50%">Composition du bol alimentaire à la sortie de l'estomac</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Eau</td>
+                    <td>Eau</td>
+                </tr>
+                <tr>
+                    <td>Sels minéraux</td>
+                    <td>Sels minéraux</td>
+                </tr>
+                <tr>
+                    <td>Amidon</td>
+                    <td>Amidon</td>
+                </tr>
+                <tr>
+                    <td>Maltose</td>
+                    <td>Maltose</td>
+                </tr>
+                <tr>
+                    <td>Protides</td>
+                    <td>Protides</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Polypeptides</td>
+                </tr>
+                <tr>
+                    <td>Lipides</td>
+                    <td>Lipides</td>
+                </tr>
+                <tr>
+                    <td>Salive</td>
+                    <td>Salive</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Suc gastrique (Pepsine + HCl)</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="question">Question 1 : Quelles sont les transformations que subisse le bol alimentaire dans l'estomac ?</div>
+        <div class="question">Question 2 : Quel est l'origine de ces transformations ?</div>
+        
+        <div class="reponse">
+            <p><strong>Réponse 1 :</strong> Après avoir passé dans l'estomac, le bol alimentaire subit ce qui suit :</p>
+            <ul>
+                <li>Apparition de polypeptide,</li>
+                <li>Apparition du suc gastrique (Pepsine + HCl).</li>
+            </ul>
+            <p><strong>Réponse 2 :</strong></p>
+            <ul>
+                <li>Suc gastrique (Pepsine + HCl) : produit par la paroi de l'estomac,</li>
+                <li>Les polypeptides sont le résultat de la digestion chimique des protides.</li>
+            </ul>
+        </div>
+        
+        <div class="important">
+            <h4>Conclusion :</h4>
+            <p>Au niveau de l'estomac, une partie des protides est transformée en molécules simples, appelé polypeptides, en présence d'eau et d'acide chlorhydrique (HCl) sécrété par l'estomac, cette réaction chimique et catalysée par l'enzyme pepsine (présente dans le suc gastrique), qui agit en milieu acide et à la température corporelle (37°C) et selon l'équation suivante :</p>
+            <div class="equation">
+                Protéine + H₂O + Pepsine + HCl → Polypeptides + Pepsine<br>
+                (37°C)
+            </div>
+        </div>
+    </div>
+    
+    <!-- PAGE 6 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="petit-titre">4. Mise en évidence de la digestion dans l'intestin grêle</div>
+        <div class="alphabet-titre">a. Activité :</div>
+        <p>Le tableau suivant représente l'analyse du chyme à la sortie de l'estomac et après avoir resté dans l'intestin grêle :</p>
+        
+        <div class="table-title">Tableau 6 : Transformation des nutriments dans l'intestin grêle</div>
+        <table>
+            <thead>
+                <tr>
+                    <th width="50%">Composition du chyme à la sortie de l'estomac</th>
+                    <th width="50%">Composition du chyme après quelques heures dans l'intestin grêle</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Eau</td>
+                    <td>Eau</td>
+                </tr>
+                <tr>
+                    <td>Sels minéraux</td>
+                    <td>Sels minéraux</td>
+                </tr>
+                <tr>
+                    <td>HCl</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Amidon</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Maltose</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Polypeptides</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Protides</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Lipides</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Vitamines</td>
+                    <td>Vitamines</td>
+                </tr>
+                <tr>
+                    <td>Suc gastrique</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>Glucose</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>Acides aminés</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>Acides gras + Glycérol</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>Suc intestinal</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>Suc pancréatique</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>Bile (liquide de la vésicule biliaire)</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="note">
+            <p><strong>Remarque :</strong> Au niveau du duodénum (segment initial de l'intestin grêle), disparition de l'amidon, du maltose, des protides, des polypeptides et des lipides contre l'apparition de glucose, d'acides aminés, d'acides gras et de glycérol, et autres.</p>
+        </div>
+        
+        <div class="question">À partir des résultats de cette analyse, déterminez les transformations majeurs que subissent les aliments dans l'intestin grêle.</div>
+        
+        <div class="reponse">
+            <p><strong>Réponse :</strong></p>
+            <p>Au niveau du l'intestin grêle, on constate les transformations suivantes :</p>
+            <ul>
+                <li>L'amidon et le maltose se transforment en → glucose ;</li>
+                <li>Les protéines, les polypeptides se transforment en → acides aminés ;</li>
+                <li>Les lipides se transforment en → acides gras et de glycérol.</li>
+            </ul>
+        </div>
+        
+        <div class="important">
+            <h4>Conclusion :</h4>
+            <p>Au niveau de l'intestin grêle, le reste d'amidon et le maltose sont transformés en glucose, le reste de protides et les polypeptides sont transformés en acides aminés et les lipides sont transformés en glycérol et acides gras.</p>
+            <p>On note aussi que l'eau, les sels minéraux et les vitamines ne subissent aucune transformation, car ils sont déjà des molécules simples.</p>
+            <p>L'ensemble glucose, acides aminés, glycérol et acides gras, l'eau, les sels minéraux et les vitamines forment ce qu'on appelle les nutriments.</p>
+        </div>
+        
+        <div class="schema">
+            <div class="schema-text">[Rapport anatomique entre le duodénum et le pancréas et le foie]</div>
+        </div>
+        
+        <div class="question">Annoter le schéma proposé.</div>
+        
+        <div class="reponse">
+            <p><strong>Réponse :</strong> 1. Œsophage 2. Estomac 3. Pancréas 4. Foie 5. Vésicule biliaire 6. Duodénum.</p>
+        </div>
+    </div>
+    
+    <!-- PAGE 7 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="alphabet-titre">Les enzymes digestives et leurs rôles</div>
+        
+        <div class="table-title">Tableau 7 : Sécrétions digestives et leurs enzymes</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Sécrétion</th>
+                    <th>Volume</th>
+                    <th>Enzymes/Composants</th>
+                    <th>Rôle</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Glandes salivaires</td>
+                    <td>1,5 L/jour</td>
+                    <td>Amylase salivaire</td>
+                    <td>Hydrolyse de l'amidon en maltose</td>
+                </tr>
+                <tr>
+                    <td>Suc gastrique</td>
+                    <td>2 L/jour</td>
+                    <td>Pepsine (Protéase)</td>
+                    <td>Hydrolyse des protéines en polypeptides</td>
+                </tr>
+                <tr>
+                    <td>Suc pancréatique</td>
+                    <td>2 L/jour</td>
+                    <td>Amylase pancréatique; Trypsine (Protéase); Peptidase</td>
+                    <td>Digestion complète des glucides, protéines</td>
+                </tr>
+                <tr>
+                    <td>Bile</td>
+                    <td>0,5 L/jour</td>
+                    <td>Sels biliaires (pas d'enzymes)</td>
+                    <td>Émulsification des lipides</td>
+                </tr>
+                <tr>
+                    <td>Suc intestinal</td>
+                    <td>1,5 L/jour</td>
+                    <td>Maltase; Peptidase; Lipase</td>
+                    <td>Digestion terminale des nutriments</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="question">Quelle est l'importance des enzymes qui existe dans les différents niveaux de système digestif ?</div>
+        
+        <div class="reponse">
+            <p><strong>Réponse :</strong> l'importance des enzymes digestives réside dans la simplification moléculaire des aliments pour obtenir les nutriments dont le corps a besoin pour ses activités.</p>
+        </div>
+        
+        <div class="section-start">
+            <div class="grand-titre">III. L'ABSORPTION INTESTINALE (PASSAGE DES NUTRIMENTS DANS LE SANG ET LA LYMPHE)</div>
+            <div class="petit-titre">1. Mise en évidence de l'absorption intestinale</div>
+            <div class="alphabet-titre">a. Activité :</div>
+            <p>Le tableau suivant représente le résultat de l'analyse du contenu du tube digestif d'un Homme ayant consommé un repas constitué de glucides, lipides et protides.</p>
+        </div>
+        
+        <div class="question">Question 1 : Décrire l'évolution de la quantité des aliments au fur et à mesure qu'ils progressent dans le tube digestif.</div>
+        
+        <div class="reponse">
+            <p><strong>Réponse :</strong> On constate que les % de glucides, lipides et protides restent stables de la bouche à la fin de l'estomac à 100%, mais au début de l'intestin grêle (duodénum) leurs % diminuent progressivement jusqu'à 0%.</p>
+        </div>
+        
+        <div class="schema">
+            <div class="schema-text">[Portion de l'intestin grêle de la souris]</div>
+        </div>
+        
+        <div class="table-title">Tableau 8 : Quantité des nutriments dans le sang entrant et sortant de l'intestin grêle</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nutriments</th>
+                    <th>Sang entrant dans l'intestin grêle</th>
+                    <th>Sang sortant de l'intestin grêle</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Glucose</td>
+                    <td>1 g/100ml</td>
+                    <td>2,8 g/100ml</td>
+                </tr>
+                <tr>
+                    <td>Autres nutriments</td>
+                    <td>4 à 8 g/100ml</td>
+                    <td>34 à 40 g/100ml</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="question">Question 2 : Dégager l'une des caractéristiques de l'intestin grêle (doc.1).</div>
+        <div class="question">Question 3 : Expliquer la variation de la quantité des nutriments dans le sang sortant de l'intestin grêle après un repas.</div>
+        
+        <div class="reponse">
+            <p><strong>Réponse :</strong></p>
+            <p>- L'intestin grêle est richement vascularisé (riche en vaisseaux sanguins)</p>
+            <p>- Cette variation est expliquée par le passage des nutriments de la lumière de l'intestin grêle vers le sang, ce phénomène est appelé absorption intestinale.</p>
+        </div>
+        
+        <div class="important">
+            <h4>Conclusion :</h4>
+            <p>Absorption intestinale : passage des nutriments de l'intestin grêle vers le sang et la lymphe.</p>
+        </div>
+        
+        <div class="question">Comment s'effectue l'absorption intestinale et qu'elles les structures responsables ?</div>
+    </div>
+    
+    <!-- PAGE 8 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="petit-titre">2. Caractéristiques de la paroi de l'intestin grêle</div>
+        <div class="alphabet-titre">a. Activité :</div>
+        <ul>
+            <li>L'intestin grêle est considéré comme un tube cylindrique de 8m de long et 0,03m de diamètre.</li>
+            <li>La surface interne de l'intestin grêle humain est de 300 m² équivalente à la surface d'une court de tennis.</li>
+        </ul>
+        
+        <div class="question">1. Calculer la surface de l'intestin grêle en utilisant la formule suivante : S = 2 π r L<br>
+        Avec π = 3,14 ; L : longueur de l'intestin, r = rayon.</div>
+        
+        <div class="question">2. Comparer le résultat calculé avec la surface la surface réelle.</div>
+        
+        <div class="reponse">
+            <p><strong>Réponses :</strong></p>
+            <p>1. S = 2 π r L = 2 × 3,14 × 0,015 × 8 = 0,754 m²</p>
+            <p>2. La surface réelle est très supérieure à la surface calculée.</p>
+        </div>
+        
+        <div class="schema">
+            <div class="schema-text">[L'intestin grêle vu en coupe]</div>
+        </div>
+        
+        <div class="schema">
+            <div class="schema-text">[Détail de l'intestin grêle au microscope]</div>
+        </div>
+        
+        <div class="note">
+            <p><strong>Le devenir des nutriments au niveau de l'intestin grêle :</strong></p>
+            <ul>
+                <li>Les sucres simples, les acides aminés passent dans les vaisseaux sanguins.</li>
+                <li>Les lipides passent dans les vaisseaux lymphatiques.</li>
+                <li>L'eau, les sels minéraux et les vitamines passent dans les vaisseaux sanguins et lymphatiques.</li>
+            </ul>
+        </div>
+        
+        <div class="schema">
+            <div class="schema-text">[Schéma d'une villosité intestinale]</div>
+        </div>
+        
+        <div class="question">3. Observer les coupes de l'intestin grêle à différentes échelles et indiquez les caractéristiques qui augmentent la surface d'absorption au niveau de l'intestin.</div>
+        <div class="question">4. Légender le schéma de la villosité intestinale et indiquez par des flèches le trajet des nutriments.</div>
+        
+        <div class="reponse">
+            <p><strong>Réponses :</strong></p>
+            <p>3. Les caractéristiques qui augmentent la surface de l'intestin grêle sont : les replis, villosités et microvillosités.</p>
+            <p>4. 1 : Épithélium intestinal 2 : capillaires sanguins 3 : vaisseau lymphatique</p>
+        </div>
+        
+        <div class="important">
+            <h4>Conclusion</h4>
+            <p>Les nombreux replis, villosités et microvillosités qui constituent la paroi intestinale, représentent donc une grande surface d'échange bien irriguée qui laisse passer les nutriments (l'eau, les sels minéraux, les vitamines, …) dans le sang et la lymphe.</p>
+        </div>
+    </div>
+    
+    <!-- PAGE 9 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <h2>ÉDUCATION ALIMENTAIRE ET HYGIÈNE DE L'APPAREIL DIGESTIF</h2>
+        
+        <div class="section-start">
+            <div class="alphabet-titre">Introduction :</div>
+            <p>Les activités quotidiennes effectuées par l'homme nécessitent que le corps reçoive les divers éléments nutritifs nécessaires pour l'alimenter en énergie et éviter les dysfonctionnements résultant de la malnutrition.</p>
+            
+            <div class="problematique">
+                <h4>Problèmes à résoudre :</h4>
+                <ul>
+                    <li>Quels sont les différents besoins alimentaires de l'organisme ?</li>
+                    <li>Quelles sont les conséquences d'une malnutrition ?</li>
+                    <li>Comment déterminer une alimentation équilibrée ?</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="grand-titre">I. LE RÔLE DES ALIMENTS</div>
+        <div class="petit-titre">1. Rôle des différents groupes d'aliments</div>
+        
+        <p>Les aliments composés peuvent être classés selon leurs rôles en :</p>
+        <ul>
+            <li><strong>Aliments Bâtisseurs :</strong> riches en protides et sels de calcium.</li>
+            <li><strong>Aliments fonctionnels :</strong> riches en vitamines et sels minéraux.</li>
+            <li><strong>Aliments énergétiques :</strong> riches en glucides et lipides.</li>
+        </ul>
+        
+        <div class="table-title">Tableau 9 : Classification des aliments selon leur rôle</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Groupe</th>
+                    <th>Exemples d'aliments</th>
+                    <th>Rôle</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Aliments énergétiques</td>
+                    <td>Pain, pâtes, pommes de terre, riz, sucre, confiture, huiles, beurre, noix</td>
+                    <td>Fournir l'énergie nécessaire aux activités du corps</td>
+                </tr>
+                <tr>
+                    <td>Aliments bâtisseurs</td>
+                    <td>Viandes, œufs, poissons, lait, fromages</td>
+                    <td>Construire le corps (les os et les muscles)</td>
+                </tr>
+                <tr>
+                    <td>Aliments fonctionnels ou protecteurs</td>
+                    <td>Légumes, fruits, eau, jus de fruit</td>
+                    <td>Protéger le corps contre les maladies et assurer son équilibre fonctions</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <!-- PAGE 10 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="grand-titre">II. LES CARENCES ALIMENTAIRES</div>
+        <div class="petit-titre">1. Définition de la carence alimentaire</div>
+        <p>La carence alimentaire est une insuffisance alimentaire en certains aliments simples.</p>
+        
+        <div class="question">- Quelles peuvent être les conséquences d'une carence alimentaire ?</div>
+        <div class="question">- Comment les prévenir ?</div>
+        
+        <div class="petit-titre">2. Quelques carences alimentaires et leurs causes</div>
+        
+        <div class="table-title">Tableau 10 : Principales carences alimentaires</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Type de carence</th>
+                    <th>Symptômes</th>
+                    <th>Causes de la maladie</th>
+                    <th>Prévention</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Le kwashiorkor</strong></td>
+                    <td>• Développement anormal<br>• Œdèmes<br>• Peau craquelée</td>
+                    <td>Carence en protides d'origine animale (quelques acides aminés)</td>
+                    <td>Consommer des aliments riches en protides d'origines animales</td>
+                </tr>
+                <tr>
+                    <td><strong>Le rachitisme</strong></td>
+                    <td>• Déformation de la boite crânienne et de la cage thoracique<br>• Jambes arquées en X ou en ( )</td>
+                    <td>• Carence en vitamine D qui fixe le calcium sur les os<br>• Carence en calcium</td>
+                    <td>• Se nourrir d'aliments riches en sels de calcium<br>• Se nourrir d'aliments riches en vitamine D<br>• S'exposer régulièrement au soleil</td>
+                </tr>
+                <tr>
+                    <td><strong>Le scorbut</strong></td>
+                    <td>• Gonflement et saignement de la gencive<br>• Chute des dents</td>
+                    <td>Carence en vitamine C</td>
+                    <td>Consommer des aliments riches en vitamine C tel que (les oranges, poivron jaune cru …)</td>
+                </tr>
+                <tr>
+                    <td><strong>Le goitre</strong></td>
+                    <td>• Hypertrophie de la glande thyroïdienne</td>
+                    <td>Manque de l'iode</td>
+                    <td>S'alimenter d'aliment riche en Iode tel que (fruits de mer, Sel de table, …)</td>
+                </tr>
+                <tr>
+                    <td><strong>Anémie</strong></td>
+                    <td>• Pâleur<br>• Fatigue<br>• Essoufflement</td>
+                    <td>Manque de fer</td>
+                    <td>Consommer des aliments riches en fer comme (chocolat noir, noix de cajou, …)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <!-- PAGE 11 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="grand-titre">III. LA RATION ALIMENTAIRE</div>
+        <div class="petit-titre">1. Définition de la ration alimentaire</div>
+        
+        <div class="activite">
+            <div class="activite-title">Activité :</div>
+            <p>L'alimentation d'un adolescent âgé de 16ans, 1,60m de taille, 50kg de poids et à activité moyenne, pendant 24heures (un jour) était comme suit :</p>
+            
+            <div class="table-title">Tableau 11 : Aliments consommés par l'adolescent</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Les aliments</th>
+                        <th>Quantité en (g)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>pain</td><td>400</td></tr>
+                    <tr><td>Fromage</td><td>50</td></tr>
+                    <tr><td>Lait entier</td><td>100</td></tr>
+                    <tr><td>Jus d'orange</td><td>200</td></tr>
+                    <tr><td>Viande de bœuf</td><td>150</td></tr>
+                    <tr><td>Haricot vert</td><td>50</td></tr>
+                    <tr><td>Pomme de terre</td><td>100</td></tr>
+                    <tr><td>Pâtes</td><td>150</td></tr>
+                    <tr><td>Tomates</td><td>100</td></tr>
+                    <tr><td>Carottes</td><td>50</td></tr>
+                    <tr><td>Pomme</td><td>200</td></tr>
+                    <tr><td>Eau</td><td>1,5 L</td></tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="table-title">Tableau 12 : Quantité d'aliments simples consommés</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Aliments simples</th>
+                    <th>Quantité consommée par l'adolescent</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Protides</td><td>101 g</td></tr>
+                <tr><td>Lipides</td><td>38 g</td></tr>
+                <tr><td>Glucides</td><td>423 g</td></tr>
+                <tr><td>Calcium</td><td>683 mg</td></tr>
+                <tr><td>Phosphore</td><td>969 mg</td></tr>
+                <tr><td>Fer</td><td>16,95 mg</td></tr>
+                <tr><td>Vitamines A</td><td>3,5 mg</td></tr>
+                <tr><td>Vitamines B</td><td>3,95 mg</td></tr>
+                <tr><td>Vitamines C</td><td>159,71 mg</td></tr>
+                <tr><td>Eau</td><td>1,5 L</td></tr>
+            </tbody>
+        </table>
+        
+        <div class="note">
+            <p><strong>Sachant que :</strong></p>
+            <ul>
+                <li>1g de glucides libère 17 kJ</li>
+                <li>1g de protides libère 17 kJ</li>
+                <li>1g de lipides libère 38 kJ d'énergie</li>
+            </ul>
+            <p><strong>Sachant que les dépenses énergétiques de l'adolescent sont estimées à 12540 kJ.</strong></p>
+        </div>
+        
+        <div class="question">1. Calculer l'apport énergétique des aliments consommés par l'adolescent.</div>
+        <div class="question">2. Vérifier en justifiant votre réponse ; si cette ration couvre les besoins énergétiques de l'adolescent.</div>
+        
+        <div class="note">
+            <p>Pour avoir une alimentation équilibrée, il faut respecter les règles suivantes :</p>
+            <div class="equation">
+                3,5 < (Quantité de glucides en g) / (quantité de protides en g) < 5<br>
+                0,7 < (Quantité de calcium en mg) / (quantité de phosphore en mg) < 1<br>
+                (Quantité de lipides en g) / (quantité de protides en g) = 1
+            </div>
+        </div>
+        
+        <div class="question">3. Montrer est-ce que l'alimentation de cet adolescent est équilibrée ou non ? justifiez votre réponse.</div>
+    </div>
+    
+    <!-- PAGE 12 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="reponse">
+            <p><strong>Réponses</strong></p>
+            <p>1. Calcul de l'apport énergétique de l'alimentation de cet adolescent :</p>
+            
+            <div class="table-title">Tableau 13 : Calcul de l'apport énergétique</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nutriment</th>
+                        <th>Calcul</th>
+                        <th>Énergie (kJ)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lipides</td>
+                        <td>38g × 38 kJ/g = 1444 kJ</td>
+                        <td>1444 kJ</td>
+                    </tr>
+                    <tr>
+                        <td>Protides</td>
+                        <td>101g × 17 kJ/g = 1717 kJ</td>
+                        <td>1717 kJ</td>
+                    </tr>
+                    <tr>
+                        <td>Glucides</td>
+                        <td>423g × 17 kJ/g = 7191 kJ</td>
+                        <td>7191 kJ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>TOTAL</strong></td>
+                        <td><strong>1444 + 1717 + 7191 = 10352 kJ</strong></td>
+                        <td><strong>10352 kJ</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <p>L'apport énergétique de ces aliments consommés par cet adolescent est : 10352 kJ</p>
+            
+            <p>2. Cette ration alimentaire consommée par l'adolescent ne couvre pas ses besoins en énergie, car ses dépenses estimées à 12540 kJ sont supérieures à l'apport énergétique de cette ration qui est de 10352 kJ.</p>
+            
+            <p>3. Calcul des ratios :</p>
+            <div class="equation">
+                Glucides/Protides = 423/101 = 4,19 (entre 3,5 et 5) → ✓<br>
+                Calcium/Phosphore = 683/969 = 0,70 (entre 0,7 et 1) → ✓<br>
+                Lipides/Protides = 38/101 = 0,38 (au lieu de ≈ 1) → ✗
+            </div>
+            
+            <p>L'alimentation de cet adolescent n'est de tout équilibrée, on constat selon les règles d'alimentation équilibrée qu'il y a un manque de lipides.</p>
+        </div>
+        
+        <div class="important">
+            <h4>Conclusion</h4>
+            <p>La ration alimentaire est la quantité qu'un individu doit consommer en une journée (24h) pour subvenir ses besoins de son organisme.</p>
+        </div>
+        
+        <div class="petit-titre">2. Évaluation des dépenses énergétiques</div>
+        
+        <div class="table-title">Tableau 14 : Dépenses énergétiques journalières selon les activités physiques</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Activité</th>
+                    <th>Dépense énergétique (kJ/h)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Course de vitesse</td><td>3000</td></tr>
+                <tr><td>Football</td><td>2500</td></tr>
+                <tr><td>Marche</td><td>1200</td></tr>
+                <tr><td>Assis au travail</td><td>350</td></tr>
+                <tr><td>Couché au lit</td><td>310</td></tr>
+            </tbody>
+        </table>
+        
+        <div class="table-title">Tableau 15 : Besoins énergétiques journaliers selon l'âge et le sexe (kJ/24h)</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Catégorie</th>
+                    <th>Femme</th>
+                    <th>Homme</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Enfant (8 ans)</td><td>environ 8 400</td><td>environ 5 900</td></tr>
+                <tr><td>Adolescent (16 à 20 ans)</td><td>environ 10 000</td><td>environ 12 800</td></tr>
+                <tr><td>Adulte</td><td>environ 8 400</td><td>environ 11 000</td></tr>
+                <tr><td>Personne âgée</td><td>environ 8 000</td><td>environ 6 000</td></tr>
+                <tr><td>Femme enceinte</td><td>8 400 à 11 300</td><td>-</td></tr>
+            </tbody>
+        </table>
+        
+        <div class="question">1. Dégager à partir des données des documents ci-haut, les facteurs faisant varier les besoins énergétiques chez l'Homme.</div>
+        <div class="question">2. Citer d'autres facteurs qui sont responsables de la variation des besoins énergétiques chez l'Homme.</div>
+        
+        <div class="reponse">
+            <p><strong>Réponses :</strong></p>
+            <p>- Les facteurs faisant varier les besoins énergétiques chez l'Homme sont : l'effort physique, l'âge, le sexe, l'état physiologique, …</p>
+            <p>- D'autre facteurs : le climat, l'état de santé, …</p>
+        </div>
+    </div>
+    
+    <!-- PAGE 13 -->
+    <div class="content page page-break">
+        <div class="page-header">
+            <h1>LES ALIMENTS, LA DIGESTION ET L'ABSORPTION</h1>
+            <div class="page-number"></div>
+        </div>
+        
+        <div class="grand-titre">IV. HYGIÈNE DE L'APPAREIL DIGESTIF</div>
+        <p>Certaines habitudes nutritionnelles entraînent des troubles digestifs qui sont à l'origine de plusieurs maladies.</p>
+        
+        <div class="problematique">
+            <h4>Questions :</h4>
+            <ul>
+                <li>Quels sont ces troubles digestifs ?</li>
+                <li>Quelles ont les règles d'hygiène de vie pour prévenir ces troubles ?</li>
+            </ul>
+        </div>
+        
+        <div class="table-title">Tableau 16 : Troubles digestifs courants et leur prévention</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Trouble digestif</th>
+                    <th>Définition</th>
+                    <th>Prévention</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Carie dentaire</strong></td>
+                    <td>Maladie infectieuse, sous forme d'une cavité qui arrive à la surface de la dent puis se propage en profondeur. Causes : consommation de glucides ; grignotage ou un mauvais brossage les dents.</td>
+                    <td>• Éviter la consommation exagérée de glucides<br>• Brosser correctement les dents régulièrement (2 fois par jour au plus)</td>
+                </tr>
+                <tr>
+                    <td><strong>Ulcère gastrique</strong></td>
+                    <td>Plaie profonde qui se forme dans la paroi interne de l'estomac. Il résulte d'une inflammation chronique de cette paroi, favorisée par la bactérie Helicobacter pylori. Causes : déséquilibre de la concentration en acide dans l'estomac et le duodénum.</td>
+                    <td>• Arrêter de fumer<br>• Éviter le stress<br>• Réduire sa consommation de café, d'alcool<br>• Avoir une alimentation équilibrée</td>
+                </tr>
+                <tr>
+                    <td><strong>Constipations</strong></td>
+                    <td>Difficulté dans l'évacuation des selles.</td>
+                    <td>• Mangez davantage d'aliments riches en fibres<br>• Buvez plus d'eau<br>• Augmentez votre niveau d'activité physique</td>
+                </tr>
+                <tr>
+                    <td><strong>Intoxications alimentaires</strong></td>
+                    <td>Infection digestive courante. Elle fait suite à l'ingestion d'aliments ou de substances contaminés par des agents pathogènes (virus, bactéries, parasites…)</td>
+                    <td>• Se laver les mains avec de l'eau chaude savonneuse avant, durant et après la préparation des aliments<br>• Se laver les mains après avoir utilisé la salle de bains<br>• Laver entièrement tous les aliments avant de les consommer ou de les faire cuire</td>
+                </tr>
+                <tr>
+                    <td><strong>Diarrhée</strong></td>
+                    <td>Émission d'au moins trois selles molles ou liquides par jour. Elle est généralement le symptôme d'une infection gastro-intestinale.</td>
+                    <td>• Bien se laver les mains<br>• Manipuler les aliments de manière sécuritaire</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="page-footer">
+            <p>--- FIN ---</p>
+        </div>
+    </div>
+</body>
+</html>
